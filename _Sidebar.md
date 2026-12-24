@@ -3,7 +3,6 @@
 - [[Home|Home]]
 - [[Getting Started|Getting-Started]]
 - [[Architecture|Architecture]]
-- [[Configurator|Configurator]]
 - [[Deployment|Deployment]]
 - [[FAQ|FAQ]]
 - [[Support|Support]]

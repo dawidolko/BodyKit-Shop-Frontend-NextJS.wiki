@@ -1,5 +1,7 @@
 # BodyKit Shop
 
+![BodyKit Shop: a picture of the project above a band with its logo, its name and bodykit.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/BodyKit-Shop-Frontend-NextJS/images/banner.jpg)
+
 BodyKit Shop is a front-end-only demo store for car body modification parts: front splitters, spoilers, diffusers, wheels and carbon fibre components. There is no backend. The whole store compiles to static HTML that can be hosted on GitHub Pages, any CDN, or behind nginx in a container.
 
 The catalog is compiled into the bundle, cart state lives in `localStorage`, and every page is generated at build time in English and Polish. This is a demonstration project: orders are not fulfilled, no payments are taken, no form sends data, and the catalog and company details are fictional.
@@ -16,6 +18,10 @@ The catalog is compiled into the bundle, cart state lives in `localStorage`, and
 - SEO: per-page metadata, `sitemap.xml` with language alternates, `robots.txt`, JSON-LD (Organization, WebSite, ItemList, FAQ, BreadcrumbList)
 - Images as AVIF and WebP at three widths with LQIP placeholders, driven by a build-time manifest
 - Self-hosted Saira fonts, an accessibility panel, an axe-core audit in CI
+
+![The catalogue with filters and the photo wall](https://raw.githubusercontent.com/dawidolko/BodyKit-Shop-Frontend-NextJS/main/docs/screenshots/shop.webp)
+
+![The contact page with an accessible, fully validated form](https://raw.githubusercontent.com/dawidolko/BodyKit-Shop-Frontend-NextJS/main/docs/screenshots/contact.webp)
 
 ## Tech stack
 

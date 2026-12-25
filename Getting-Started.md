@@ -28,6 +28,8 @@ Reproduce the production build locally:
 NEXT_PUBLIC_SITE_URL=https://bodykit.dawidolko.pl npm run build
 ```
 
+![The BodyKit Shop home page: the headline above a red car and the car filter](https://raw.githubusercontent.com/dawidolko/BodyKit-Shop-Frontend-NextJS/main/docs/readme/desktop.webp)
+
 ## Quality checks
 
 ```bash
